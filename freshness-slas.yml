@@ -1,0 +1,9 @@
+freshness_policies:
+ tier_1_billing:
+  max_latency_hours: 1
+  alert_channel : #data-critical
+  on_failure : page_on_call
+tier_2_funnels:
+ max_latency_hours : 6
+ alert_channel : #analytics-ops
+ on_failure : slack_alert
